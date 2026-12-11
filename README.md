@@ -28,8 +28,8 @@
 - Data Visualization Dashboards
 
 ### 🌐 Connect With Me
-- LinkedIn: Add your LinkedIn URL
-- GitHub: Add your GitHub URL
+- LinkedIn: https://www.linkedin.com/in/abirami-mathivanan-66775a324?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- instagram: https://www.instagram.com/abirami.mathivanan.msa?avpt=OXJsbzRrdXg2c3M3
 
 ✨ Always learning, building and exploring new technologies!
 # abirami-mathivanan
